@@ -78,5 +78,3 @@ Pour le backend, voir [`backend/README.md`](backend/README.md). Copie `backend/.
 ## Auteur
 **Yassine Siari**, étudiant en MSc Data Management à l'ECE Paris.
 [LinkedIn](https://www.linkedin.com/in/yassine-siari-86066a355) · yassine.siari2004@gmail.com
-
-Travaux présentés dans une publication internationale : *Sustainability* (2026).
