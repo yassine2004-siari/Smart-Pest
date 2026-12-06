@@ -30,6 +30,8 @@ SmartPest est un système de protection des cultures qui combine la **vision par
 
 L'objectif fixé (mAP@50 ≥ 80 %) est atteint. Le détail par époque se trouve dans [`model/results.csv`](model/results.csv) et la configuration dans [`model/args.yaml`](model/args.yaml).
 
+📥 **[Télécharger le modèle entraîné (`best.pt`, release v1.0)](https://github.com/yassine2004-siari/Smart-Pest/releases/download/v1.0/best.pt)**
+
 | Courbes d'entraînement | Matrice de confusion | Courbe précision-rappel |
 |---|---|---|
 | ![](docs/yolo_training_curves.png) | ![](docs/yolo_confusion_matrix.png) | ![](docs/yolo_pr_curve.png) |
@@ -38,7 +40,8 @@ L'objectif fixé (mAP@50 ≥ 80 %) est atteint. Le détail par époque se trouve
 ```bash
 pip install ultralytics
 yolo detect train model=yolov8n.pt data=data.yaml epochs=50 imgsz=640 batch=4
-yolo detect predict model=runs/detect/train/weights/best.pt source=image.jpg
+# ou directement avec le modèle publié :
+yolo detect predict model=best.pt source=image.jpg
 ```
 
 ## Architecture
